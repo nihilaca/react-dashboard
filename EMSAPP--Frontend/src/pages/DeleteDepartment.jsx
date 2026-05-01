@@ -12,7 +12,7 @@ const DeleteDepartment = () => {
     useEffect(() => {
         const fetchDepartment = async () => {
             try {
-                const deptRes = await axios.get(`http://localhost:8000/api/departments/${id}/`);
+                const deptRes = await axios.get(`https://emsapi-backend.onrender.com/api/departments/${id}/`);
                 setDepartmentName(deptRes.data.Dept_name);
             } catch (error) {
                 console.error(error);
@@ -35,7 +35,7 @@ const DeleteDepartment = () => {
             }
 
             await axios.delete(
-                `http://localhost:8000/api/departments/${id}/`,
+                `https://emsapi-backend.onrender.com/api/departments/${id}/`,
                 {
                     headers: { Authorization: `Token ${token}` }
                 }

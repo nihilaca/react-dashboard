@@ -14,7 +14,7 @@ const AddDepartment = () => {
             const token = localStorage.getItem("token") // Get token from localstorage for authentication
 
             await axios.post(
-                "http://localhost:8000/api/departments/",
+                "https://emsapi-backend.onrender.com/api/departments/",
                 { Dept_name: departmentName },  // Data send to API
                 { headers: { Authorization: `Token ${token}` } }
             );

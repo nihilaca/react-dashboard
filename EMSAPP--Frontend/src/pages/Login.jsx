@@ -13,7 +13,7 @@ const Login = () => {   // This is a functional component (Login Page/Component)
         e.preventDefault();  // prevent page reload on form submission
 
         try {
-            const res = await axios.post('http://localhost:8000/api/login/', {  // Sends a POST request to the backend API with the username and password
+            const res = await axios.post('https://emsapi-backend.onrender.com/api/login/', {  // Sends a POST request to the backend API with the username and password
                 username,
                 password,
             });

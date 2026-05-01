@@ -22,9 +22,9 @@ const EditEmployee = () => {
         const fetchEmployee = async () => {
             try {
 
-                const empRes = await axios.get(`http://localhost:8000/api/employees/${id}/`);   // API call to get employeee details by id
+                const empRes = await axios.get(`https://emsapi-backend.onrender.com/api/employees/${id}/`);   // API call to get employeee details by id
 
-                const deptRes = await axios.get("http://localhost:8000/api/departments/");
+                const deptRes = await axios.get("https://emsapi-backend.onrender.com/api/departments/");
 
                 setEmployeeName(empRes.data.Emp_name);
                 setDesignation(empRes.data.Designation);
@@ -53,7 +53,7 @@ const EditEmployee = () => {
             const today = new Date().toISOString().split("T")[0];  // Get today's date
 
             await axios.put(
-                `http://localhost:8000/api/employees/${id}/`,
+                `https://emsapi-backend.onrender.com/api/employees/${id}/`,
                 {
                     Emp_name: employeeName,
                     Designation: Designation,

@@ -19,7 +19,7 @@ const AddEmployee = () => {
     useEffect(() => {
         const fetchDepartments = async () => {
             try {
-                const response = await axios.get("http://localhost:8000/api/departments/");
+                const response = await axios.get("https://emsapi-backend.onrender.com/api/departments/");
                 setDepartments(response.data);
             } catch (error) {
                 alert("Error fetching departments");
@@ -39,7 +39,7 @@ const AddEmployee = () => {
             const today = new Date().toISOString().split("T")[0];  // Get today's date
 
             await axios.post(
-                "http://localhost:8000/api/employees/",
+                "https://emsapi-backend.onrender.com/api/employees/",
                 {
                     Emp_name: employeeName,
                     Designation: Designation,

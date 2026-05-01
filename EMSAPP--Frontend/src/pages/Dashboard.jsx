@@ -20,9 +20,9 @@ const Dashboard = () => {    // Dashboard component to display user information 
 
         const fetchData = async () => {
             try {
-                const employeeResponse = await axios.get("http://localhost:8000/api/employees/");    // Fetch employee data from backend API
+                const employeeResponse = await axios.get("https://emsapi-backend.onrender.com/api/employees/");    // Fetch employee data from backend API
 
-                const departmentResponse = await axios.get("http://localhost:8000/api/departments/");   // Fetch department data from backend API
+                const departmentResponse = await axios.get("https://emsapi-backend.onrender.com/api/departments/");   // Fetch department data from backend API
 
                 // Modify the department data to create a mapping of Dept_id to Dept_name for easy lookup
                 // [{"Dept_id": 1, "Dept_name": "HR"}]] -> {1: "HR"}

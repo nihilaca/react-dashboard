@@ -13,7 +13,7 @@ const DeleteEmployee = () => {
     useEffect(() => {
         const fetchEmployee = async () => {
             try {
-                const empRes = await axios.get(`http://localhost:8000/api/employees/${id}/`);
+                const empRes = await axios.get(`https://emsapi-backend.onrender.com/api/employees/${id}/`);
 
                 setEmployeeName(empRes.data.Emp_name);
             }
@@ -38,7 +38,7 @@ const DeleteEmployee = () => {
             }
 
             await axios.delete(
-                `http://localhost:8000/api/employees/${id}/`,
+                `https://emsapi-backend.onrender.com/api/employees/${id}/`,
                 {
                     headers: { Authorization: `Token ${token}` }
                 }
